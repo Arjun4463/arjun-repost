@@ -1,0 +1,10 @@
+public class Tester{
+public statiuc void main (String[]args]{
+ 
+
+short b1 = 10;
+char b2 = 2;
+int b = b1 +b2;
+System.out.println(b);
+}
+}
